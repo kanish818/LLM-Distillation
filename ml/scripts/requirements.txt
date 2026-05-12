@@ -1,0 +1,19 @@
+# ml/scripts/requirements.txt
+
+# Core ML/DL Framework
+torch
+
+# Hugging Face Ecosystem
+transformers
+datasets
+peft
+bitsandbytes
+accelerate
+evaluate
+
+# Utilities
+pyyaml
+tqdm
+pandas
+numpy
+scipy
