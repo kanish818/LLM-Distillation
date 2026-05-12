@@ -1,0 +1,12 @@
+# apps/api/requirements.txt
+# Web Framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sse-starlette
+
+# Machine Learning & Model Serving
+torch --index-url https://download.pytorch.org/whl/cpu
+transformers
+accelerate
