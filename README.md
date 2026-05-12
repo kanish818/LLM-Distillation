@@ -8,15 +8,6 @@ This project demonstrates the process of **knowledge distillation** to compress 
 
 We fine-tune a **Google Gemma 7B** (teacher) on the SQuAD dataset and distill its knowledge into a **Gemma 2B** (student) model. The final distilled model is served via a high-performance FastAPI backend and is interactive through a retro-themed React web interface.
 
----
-
-## 🚀 Live Demos
-
--   **Frontend UI:** Add your deployed LLM Optimization frontend URL here.
--   **Backend API:** Add your deployed LLM Optimization API URL here.
--   **Model Registry:** Add your published student-model artifact URL here.
--   **Source Code (GitHub):** [**kanish818/LLM-Distillation**](https://github.com/kanish818/LLM-Distillation)
-
 ## ✨ Key Features
 
 -   **🧠 Efficient Distillation:** Implements a sophisticated distillation process combining cross-entropy, KL divergence, and hidden state MSE loss to transfer knowledge effectively.
